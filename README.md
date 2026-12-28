@@ -25,7 +25,7 @@ Online stores I rebuilt for leading Egyptian and Saudi brands:
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Coachly](https://github.com/ramyysameh/coachly) ([live](https://coachly-gules.vercel.app)) | Training and nutrition app for coaches and their clients, with workout logging and real-time chat | Next.js, TypeScript, Supabase |
+| [Coachly](https://github.com/ramyysameh/coachly) (in development) | Training and nutrition app for coaches and their clients, with workout logging and real-time chat | Next.js, TypeScript, Supabase |
 | [True: Size Chart](https://github.com/ramyysameh/true-size-chart) | Shopify app that turns height, weight and body shape into one recommended size | React Router, Prisma, PostgreSQL |
 | [Smart Grocery Planner](https://github.com/ramyysameh/idss) | Forecasts food prices and plans low-cost meals (team project) | Python, Prophet, PuLP, Streamlit |
 | [CloudPaste](https://github.com/ramyysameh/Cloud) | Self-hosted note and snippet sharing in four containers | Docker, Nginx, Express, PostgreSQL |
