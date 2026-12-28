@@ -10,6 +10,17 @@ Full-stack and Shopify app developer in Cairo, Egypt. I build web apps from the 
 - AI that turns product photos into 3D frame models.
 - Merchant app built with React Router, Prisma and PostgreSQL.
 
+## Website rebuilds
+
+Online stores I rebuilt for leading Egyptian and Saudi brands:
+
+| Brand | Sells | Country | Platform |
+|---|---|---|---|
+| [Loly Accessories](https://loly-accessories.com/en/) | Accessories | Egypt | WooCommerce |
+| [DIDO Fashion](https://didoeg.com) | Womenswear | Egypt | Shopify |
+| [Gripz](https://gripz.co) | Eyewear | Egypt | Shopify |
+| [Soft Valle](https://soft-valle.com) | Hair extensions | Saudi Arabia | Salla |
+
 ## Projects
 
 | Project | What it does | Built with |
